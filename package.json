@@ -1,0 +1,12 @@
+{
+  "name": "mod-pack-bot",
+  "version": "1.0.0",
+  "description": "Discord moderation & utility slash commands pack",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.16.3"
+  }
+}
