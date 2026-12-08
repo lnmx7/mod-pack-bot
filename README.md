@@ -2,7 +2,7 @@
 
 > A ready Discord bot project with 10 slash commands in separate files: /ban, /timeout, /clear, /lock, /slowmode and /rollsr for moderation, /announce for announcements, and /avatar, /userinfo and /serverinfo for info. Everything is registered automatically with cooldowns and error handling, you can drop any command by deleting its file, and an extras folder adds auto role and staying in a voice channel.
 
-[🌐 Live page / صفحة المشروع](https://ahmadds.qzz.io/w/mod-pack-bot) · [⬇️ Download / تحميل](https://ahmadds.qzz.io/files/mod_pack_bot.zip)
+[🌐 Live page / صفحة المشروع](https://lnmxapp.com/w/mod-pack-bot) · [⬇️ Download / تحميل](https://lnmxapp.com/files/mod_pack_bot.zip)
 
 **Version:** 1.0.0  
 **Language:** JavaScript  
@@ -42,6 +42,6 @@ node index.js
 مشروع بوت ديسكورد جاهز فيه 10 أوامر سلاش في ملفات منفصلة: /ban و/timeout و/clear و/lock و/slowmode و/rollsr للإدارة، و/announce للإعلانات، و/avatar و/userinfo و/serverinfo للمعلومات. يتسجل كل شي تلقائياً مع كولداون ومعالجة أخطاء، وتقدر تحذف أي أمر ما تبيه بحذف ملفه، مع مجلد إضافات للرتبة التلقائية والبقاء في روم صوتي.
 
 ---
-Made with ❤️ — more projects at https://ahmadds.qzz.io
+Made with ❤️ — more projects at https://lnmxapp.com
 
 📦 [All versions / كل الإصدارات](https://github.com/lnmx7/mod-pack-bot/releases)
